@@ -1,0 +1,121 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: #eaf7ea; 
+  color: #2b2b2b;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Container ===== */
+.container {
+  max-width: 850px;
+  margin: 50px auto;
+  background: #ffffff; 
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+/* ===== Header & Navigation (from layout) ===== */
+header {
+  text-align: center;
+  background: #b7e4c7; 
+  padding: 20px 0;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  color: #1b4332; 
+  font-size: 2em;
+}
+
+header nav a {
+  color: #2d6a4f;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 10px;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Intro Section ===== */
+.intro {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.intro h2 {
+  color: #1b4332;
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  background: #d8f3dc;
+  border-left: 4px solid #2d6a4f;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.contact h3 {
+  color: #1b4332;
+}
+
+.contact a {
+  color: #2d6a4f;
+  font-weight: 500;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Project Cards (for Work page) ===== */
+.project {
+  background: #f1fdf1;
+  border: 1px solid #a3d9a5;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.project h2 {
+  color: #1b4332;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #2d6a4f;
+  font-weight: 500;
+}
+
+.footer a {
+  color: #2d6a4f;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Buttons / Links ===== */
+.links a {
+  display: inline-block;
+  background: #2d6a4f;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin: 5px;
+  transition: 0.3s ease;
+}
+
+.links a:hover {
+  background: #1b4332;
+}
